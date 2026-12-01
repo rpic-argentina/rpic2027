@@ -32,6 +32,7 @@
     <div class="prose">
       {{ .Content }}
       {{ with .Params.call.note }}<p class="note">{{ . }}</p>{{ end }}
+      {{ with .Params.call.remark }}<p class="note">{{ . }}</p>{{ end }}
     </div>
   </div>
 </section>
@@ -69,7 +70,7 @@
       <b>{{ .Params.venue.name }}</b>
       {{ range $i, $l := .Params.venue.address }}{{ if $i }}<br>{{ end }}{{ $l }}{{ end }}
       <span class="org-line"><span class="eyebrow">{{ .Params.venue.organizer_label }}</span>
-      {{ range $i, $l := .Params.venue.organizer }}{{ if $i }}<br>{{ end }}{{ $l }}{{ end }}</span>
+      {{ range $i, $l := .Params.venue.organizer }}{{ if $i }}<br>{{ end }}{{ $l | markdownify }}{{ end }}</span>
     </address>
   </div>
 </section>

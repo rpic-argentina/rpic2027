@@ -12,7 +12,8 @@ status:
 call:
   eyebrow: "Primera circular"
   title: "Llamado a presentación de trabajos"
-  note: "La plataforma de envío, las plantillas (Word y LaTeX) y el programa se anunciarán en este sitio."
+  note: "El enlace de envío de trabajos, las plantillas (Word y LaTeX) y el programa se anunciarán próximamente en este sitio."
+  remark: "AGRADECIMIENTO: Se utiliza el servicio CMT de Microsoft para gestionar el proceso de revisión por pares de esta conferencia. Este servicio fue proporcionado de forma gratuita por Microsoft, que asumió todos los gastos, incluidos los costes de los servicios en la nube Azure, así como los de desarrollo y soporte de software."
 dates:
   eyebrow: "Calendario"
   title: "Fechas importantes"
@@ -50,7 +51,7 @@ venue:
     - "Río Cuarto, Córdoba, Argentina"
   organizer_label: "Organiza"
   organizer:
-    - "Grupo de Electrónica Aplicada (GEA)"
+    - "[Grupo de Electrónica Aplicada (GEA)](https://gea.ing.unrc.edu.ar/)"
     - "Departamento de Electricidad y Electrónica"
     - "Facultad de Ingeniería, Universidad Nacional de Río Cuarto"
 ---

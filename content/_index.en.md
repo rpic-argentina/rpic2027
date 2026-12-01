@@ -13,6 +13,7 @@ call:
   eyebrow: "First announcement"
   title: "Call for papers"
   note: "The submission platform, the templates (Word and LaTeX) and the program will be announced on this site."
+  remark: "ACKNOWLEDGMENT: The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support."
 dates:
   eyebrow: "Calendar"
   title: "Important dates"
@@ -50,7 +51,7 @@ venue:
     - "Río Cuarto, Córdoba, Argentina"
   organizer_label: "Organized by"
   organizer:
-    - "Grupo de Electrónica Aplicada (GEA)"
+    - "[Grupo de Electrónica Aplicada (GEA)](https://gea.ing.unrc.edu.ar/)"
     - "Department of Electricity and Electronics"
     - "School of Engineering, Universidad Nacional de Río Cuarto"
 ---
