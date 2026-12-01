@@ -12,7 +12,7 @@ status:
 call:
   eyebrow: "First announcement"
   title: "Call for papers"
-  note: "The submission platform, the templates (Word and LaTeX) and the program will be announced on this site."
+  note: "The submission link, the templates (Word and LaTeX) and the program will be announced on this site."
   remark: "ACKNOWLEDGMENT: The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support."
 dates:
   eyebrow: "Calendar"
