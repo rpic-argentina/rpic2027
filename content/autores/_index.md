@@ -14,9 +14,14 @@ La plataforma de envío se anunciará en este sitio.
 
 ## Plantillas
 
-Las plantillas estarán disponibles en dos formatos: Word y LaTeX.
+Las plantillas están disponibles en formatos Word y LaTeX.
+- Plantillas para trajos profesionales:
+  - [Plantilla LaTeX](/templates/RPIC2027_conference-latex-template.zip)
+  - [Plantilla Word](/templates/RPIC2027_conference-template-a4.docx)
+- Plantillas para trabajos estudiantiles:
+  - [Plantilla LaTeX estudiantil](/templates/RPIC2027_Estudiantil_conference-latex-template.zip)
+  - [Plantilla Word estudiantil](/templates/RPIC2027_Estudiantil_conference-template-a4.docx)
 
-> **A completar:** enlaces de descarga.
 
 ## Proceso de revisión y fechas
 
