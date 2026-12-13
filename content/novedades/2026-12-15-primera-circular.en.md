@@ -2,6 +2,12 @@
      and change only the title and date. -->
 <!-- title: "RPIC 2027 first call for papers" -->
 <!-- date: 2026-12-15 -->
+---
+title: "RPIC 2027 first call for papers"
+date: 2026-12-15
+summary: "The first call for papers of the 22nd RPIC is now available."
+draft: false
+---
 
 The first call for papers of the 22nd RPIC is now available. The conference will take place September 22–24, 2027, at the Universidad Nacional de Río Cuarto.
 
