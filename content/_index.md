@@ -12,7 +12,10 @@ status:
 call:
   eyebrow: "Primera circular"
   title: "Llamado a presentación de trabajos"
-  note: "El enlace de envío de trabajos, las plantillas (Word y LaTeX) y el programa se anunciarán próximamente en este sitio."
+  note: "Las plantillas (Word y LaTeX) y las instrucciones para autores están en [Autores](/autores/). El enlace de envío de trabajos y el programa se anunciarán próximamente."
+  download:
+    label: "Descargar la primera circular (PDF)"
+    url: "/cfp/RPIC2027_Primera_circular.pdf"
   remark: "AGRADECIMIENTO: Se utiliza el servicio CMT de Microsoft para gestionar el proceso de revisión por pares de esta conferencia. Este servicio fue proporcionado de forma gratuita por Microsoft, que asumió todos los gastos, incluidos los costes de los servicios en la nube Azure, así como los de desarrollo y soporte de software."
 dates:
   eyebrow: "Calendario"
