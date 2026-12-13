@@ -125,3 +125,14 @@ footer p{margin:0;font-family:var(--display);font-size:.8rem;letter-spacing:.14e
 footer .social a{border:1px solid var(--line);background:var(--surface)}
 @media (max-width:720px){.nav .sub{left:0}}
 @media (prefers-reduced-motion:reduce){.social a{transition:none}}
+
+/* Novedades y entradas */
+.post-date{margin:-.8rem 0 1.5rem;color:var(--muted);font-size:.9rem}
+.news-list{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1rem;max-width:48rem}
+.news-list li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem}
+.news-list time{display:block;font-family:var(--display);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--violet)}
+.news-list h2{font-size:1.2rem;font-weight:600;text-transform:none;letter-spacing:0;margin:.3rem 0 .4rem}
+.news-list h2::after{display:none}
+.news-list h2 a{color:var(--navy);text-decoration:none}
+.news-list h2 a:hover{color:var(--violet)}
+.news-list p{margin:0;color:var(--muted);font-size:.95rem}

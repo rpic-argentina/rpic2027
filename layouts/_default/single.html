@@ -2,6 +2,7 @@
 <section>
   <div class="wrap">
     <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Date }}{{ if not .IsZero }}<p class="post-date"><time datetime="{{ .Format "2006-01-02" }}">{{ . | time.Format ":date_long" }}</time></p>{{ end }}{{ end }}
     <div class="prose page-body">{{ .Content }}</div>
   </div>
 </section>

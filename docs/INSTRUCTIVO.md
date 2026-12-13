@@ -209,6 +209,14 @@ Los párrafos del llamado son el cuerpo del archivo (debajo del segundo `---`). 
    El `weight` determina el orden en el menú (menor = más a la izquierda).
 5. Para una **novedad individual**, crear dentro de la carpeta un archivo como `2027-01-15-titulo.md` con `date: 2027-01-15` en el encabezado: la lista de la sección las muestra automáticamente.
 
+### Borradores (`draft`) y fechas futuras
+
+- Una página con `draft: true` **no se publica**: ni en la web ni en la vista previa de Cloudflare. Para verla en tu computadora usá `hugo server -D`.
+- Para publicarla (o verla en la vista previa), cambiá a `draft: false`.
+- Una novedad con `date` en el futuro tampoco se publica hasta que llegue esa fecha. Si una novedad no aparece, revisar su fecha.
+- Para crear una novedad con el encabezado ya armado: `hugo new novedades/2027-02-01-titulo.md` (y su versión en inglés, `…titulo.en.md`).
+- Las secciones **Novedades** y **Autores** ya vienen creadas como borrador en `content/novedades/` y `content/autores/`.
+
 ## 10. Guía rápida de Markdown
 
 | Quiero | Escribo |

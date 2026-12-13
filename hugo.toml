@@ -62,6 +62,28 @@ disableKinds = ["taxonomy", "term", "RSS"]
   instagram = "https://www.instagram.com/rpic_argentina/"
   facebook  = "https://www.instagram.com/rpic_argentina/"  # temporal: cambiar cuando exista la página de Facebook
 
+
+# ---------- Menú: novedades e información para autores ----------
+[[languages.es.menus.main]]
+  name = "Novedades"
+  url = "/novedades/"
+  weight = 25
+[[languages.es.menus.main]]
+  name = "Autores"
+  url = "/autores/"
+  weight = 35
+
+[[languages.en.menus.main]]
+  name = "News"
+  url = "/en/novedades/"
+  weight = 25
+[[languages.en.menus.main]]
+  name = "Authors"
+  url = "/en/autores/"
+  weight = 35
+
+
+
 # ---------- Menú: ediciones anteriores (desplegable) ----------
 [[languages.es.menus.main]]
   name = "Ediciones anteriores"
@@ -92,3 +114,6 @@ disableKinds = ["taxonomy", "term", "RSS"]
   parent = "previous"
   url = "https://sites.google.com/view/rpic2023/ediciones-anteriores/2023"
   weight = 20
+
+
+
