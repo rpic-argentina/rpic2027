@@ -31,7 +31,8 @@
     </div>
     <div class="prose">
       {{ .Content }}
-      {{ with .Params.call.note }}<p class="note">{{ . }}</p>{{ end }}
+      {{ with .Params.call.note }}<p class="note">{{ . | markdownify }}</p>{{ end }}
+      {{ with .Params.call.download }}<p class="download"><a href="{{ .url | relURL }}" download>{{ .label }}</a></p>{{ end }}
       {{ with .Params.call.remark }}<p class="note">{{ . }}</p>{{ end }}
     </div>
   </div>
