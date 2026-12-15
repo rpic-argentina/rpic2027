@@ -12,11 +12,11 @@ status:
 call:
   eyebrow: "First announcement"
   title: "Call for papers"
-  note: "Templates (Word and LaTeX) and author instructions are available on the [Authors](/en/autores/) page. The submission link and the program will be announced soon."
+  note: ""
   download:
     label: "Download the call for papers (PDF)"
-    url: "/cfp/RPIC2027_Call_for_papers.pdf"
-  remark: "ACKNOWLEDGMENT: The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support."
+    url: "/cfp/1st_Call_for_papers_RPIC_2027_en.pdf"
+  remark: "Templates (Word and LaTeX) and author instructions are available on the [Authors](/en/autores/) page. The submission link will be announced soon."
 dates:
   eyebrow: "Calendar"
   title: "Important dates"

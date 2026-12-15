@@ -16,7 +16,8 @@ El enlace para envío de trabajos se publicará próximamente.
 
 **Fecha límite de envío: 3 de mayo de 2027.**
 
-{{< subtext >}}AGRADECIMIENTO: Se utiliza el servicio CMT de Microsoft para gestionar el proceso de revisión por pares de esta conferencia. Este servicio fue proporcionado de forma gratuita por Microsoft, que asumió todos los gastos, incluidos los costes de los servicios en la nube Azure, así como los de desarrollo y soporte de software.{{< /subtext >}}
+{{< subtext >}}AGRADECIMIENTO: Se utiliza el servicio CMT de Microsoft para gestionar el proceso de revisión por pares de esta conferencia. {{< /subtext >}}
+{{< subtext >}}Este servicio fue proporcionado de forma gratuita por Microsoft, que asumió todos los gastos, incluidos los costes de los servicios en la nube Azure, así como los de desarrollo y soporte de software.{{< /subtext >}}
 
 ## Plantillas
 

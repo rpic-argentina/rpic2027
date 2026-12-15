@@ -1,7 +1,7 @@
 ---
 title: "RPIC 2027 call for papers"
 date: 2026-12-15
-summary: "We have published the call for papers, with the topics of interest and the important dates."
+summary: "We have published the [call for papers](/cfp/1st_Call_for_papers_RPIC_2027_en.pdf), with the topics of interest and the important dates."
 draft: false
 ---
 
@@ -11,4 +11,4 @@ The call presents the topics of interest and the important dates. The deadline f
 
 The [Authors](/en/autores/) page has the Word and LaTeX templates and the instructions for authors. The submission link will be published soon.
 
-[Download the call for papers (PDF)](/cfp/RPIC2027_Call_for_papers.pdf)
+[Download the call for papers (PDF)](/cfp/1st_Call_for_papers_RPIC_2027_en.pdf)

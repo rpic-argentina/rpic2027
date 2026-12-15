@@ -15,6 +15,10 @@ Maximum length: 6 pages.
 
 **Submission deadline: May 3, 2027.**
 
+{{< subtext >}}ACKNOWLEDGMENT: The Microsoft CMT service was used for managing the peer-reviewing process for this conference. {{< /subtext >}}
+{{< subtext >}}This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.{{< /subtext >}}
+
+
 ## Templates
 
 Papers must be prepared with the RPIC 2027 templates, in IEEE format. There is a single template for all papers, including RPIC Estudiantil papers.
