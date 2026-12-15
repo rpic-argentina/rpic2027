@@ -1,5 +1,5 @@
 <li>
   {{ with .Date }}{{ if not .IsZero }}<time datetime="{{ .Format "2006-01-02" }}">{{ . | time.Format ":date_long" }}</time>{{ end }}{{ end }}
   <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-  {{ with or .Params.summary (.Summary | plainify | truncate 200) }}<p>{{ . }}</p>{{ end }}
+  {{ with or .Params.summary (.Summary | plainify | truncate 200) }}<p>{{ . | markdownify  }}</p>{{ end }}
 </li>

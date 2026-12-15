@@ -29,7 +29,7 @@
   <div class="wrap">
     <h2>{{ i18n "news_title" }}</h2>
     <ul class="news-list news-home">
-      {{ range . }}{{ partial "news-item.html" . }}{{ end }}
+      {{ range . }}{{ partial "news-item.html" .  }}{{ end }}
     </ul>
     {{ with $.Site.GetPage "/novedades" }}<p class="news-more"><a href="{{ .RelPermalink }}">{{ i18n "news_all" }} →</a></p>{{ end }}
   </div>

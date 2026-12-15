@@ -1,7 +1,7 @@
 ---
 title: "Primera circular de la RPIC 2027"
 date: 2026-12-15
-summary: "Publicamos la primera circular, con los temas de interés y las fechas importantes."
+summary: "Publicamos la [primera circular](/cfp/RPIC2027_Primera_circular.pdf), con los temas de interés y las fechas importantes. "
 draft: false
 ---
 
