@@ -12,8 +12,12 @@ status:
 call:
   eyebrow: "Primera circular"
   title: "Llamado a presentación de trabajos"
-  note: "El enlace de envío de trabajos, las plantillas (Word y LaTeX) y el programa se anunciarán próximamente en este sitio."
-  remark: "AGRADECIMIENTO: Se utiliza el servicio CMT de Microsoft para gestionar el proceso de revisión por pares de esta conferencia. Este servicio fue proporcionado de forma gratuita por Microsoft, que asumió todos los gastos, incluidos los costes de los servicios en la nube Azure, así como los de desarrollo y soporte de software."
+  note: ""
+  download:
+    label: "Descargar la primera circular (PDF)"
+    url: "/cfp/RPIC2027_Primera_circular.pdf"
+  remark: "Las plantillas (Word y LaTeX) y las instrucciones para autores en la sección pueden encontrarse en la sección [Autores](/autores/). El enlace de envío de trabajos y el programa se anunciarán próximamente." 
+  
 dates:
   eyebrow: "Calendario"
   title: "Fechas importantes"
@@ -28,20 +32,21 @@ topics:
   items:
     - "Control de procesos"
     - "Control de sistemas no lineales"
+    - "Modelado y simulación de sistemas dinámicos"
+    - "Identificación de sistemas y control basado en datos"
     - "Planificación y control de la producción"
     - "Procesamiento de señales e imágenes"
     - "Inteligencia artificial"
-    - "Comunicaciones"
-    - "Robótica"
+    - "Monitoreo de condición y diagnóstico de fallas"
+    - "Instrumentación, sensores y actuadores"
     - "Sistemas embebidos e Internet de las cosas"
+    - "Comunicaciones"
     - "Microelectrónica"
+    - "Robótica"
     - "Electrónica de potencia"
     - "Sistemas eléctricos de potencia"
     - "Energías renovables y microrredes eléctricas"
-    - "Diagnóstico en máquinas eléctricas"
-    - "Instrumentación, sensores y actuadores"
     - "Bioprocesos, bioingeniería y bioinformática"
-    - "Modelado y simulación de sistemas dinámicos"
 venue:
   eyebrow: "Lugar"
   title: "Sede"

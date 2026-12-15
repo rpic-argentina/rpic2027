@@ -5,13 +5,7 @@
     {{ with .Content }}<div class="prose page-body">{{ . }}</div>{{ end }}
     {{ with .Pages }}
     <ul class="news-list">
-      {{ range . }}
-      <li>
-        {{ with .Date }}{{ if not .IsZero }}<time datetime="{{ .Format "2006-01-02" }}">{{ . | time.Format ":date_long" }}</time>{{ end }}{{ end }}
-        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-        {{ with or .Params.summary (.Summary | plainify | truncate 200) }}<p>{{ . }}</p>{{ end }}
-      </li>
-      {{ end }}
+      {{ range . }}{{ partial "news-item.html" . }}{{ end }}
     </ul>
     {{ end }}
   </div>

@@ -4,3 +4,7 @@ days_many:
   other: "Faltan {n} días"
 days_one:
   other: "Falta 1 día"
+news_title:
+  other: "Novedades"
+news_all:
+  other: "Ver todas las novedades"
