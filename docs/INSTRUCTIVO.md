@@ -209,6 +209,8 @@ Los párrafos del llamado son el cuerpo del archivo (debajo del segundo `---`). 
    El `weight` determina el orden en el menú (menor = más a la izquierda).
 5. Para una **novedad individual**, crear dentro de la carpeta un archivo como `2027-01-15-titulo.md` con `date: 2027-01-15` en el encabezado: la lista de la sección las muestra automáticamente.
 
+La portada muestra automáticamente las **dos novedades más recientes** (según su `date`), con un enlace a la sección. Si no hay novedades publicadas, ese bloque no aparece.
+
 ### Borradores (`draft`) y fechas futuras
 
 - Una página con `draft: true` **no se publica**: ni en la web ni en la vista previa de Cloudflare. Para verla en tu computadora usá `hugo server -D`.

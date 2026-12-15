@@ -136,3 +136,7 @@ footer .social a{border:1px solid var(--line);background:var(--surface)}
 .news-list h2 a{color:var(--navy);text-decoration:none}
 .news-list h2 a:hover{color:var(--violet)}
 .news-list p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* Novedades en la portada */
+.news-home{max-width:none;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr))}
+.news-more{margin:1.2rem 0 0;font-family:var(--display);font-weight:500}

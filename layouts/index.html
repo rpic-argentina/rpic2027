@@ -23,6 +23,18 @@
 {{ end }}
 
 {{ define "main" }}
+{{ $news := (where .Site.RegularPages "Section" "novedades").ByDate.Reverse }}
+{{ with first 2 $news }}
+<section id="novedades">
+  <div class="wrap">
+    <h2>{{ i18n "news_title" }}</h2>
+    <ul class="news-list news-home">
+      {{ range . }}{{ partial "news-item.html" . }}{{ end }}
+    </ul>
+    {{ with $.Site.GetPage "/novedades" }}<p class="news-more"><a href="{{ .RelPermalink }}">{{ i18n "news_all" }} →</a></p>{{ end }}
+  </div>
+</section>
+{{ end }}
 <section id="llamado">
   <div class="wrap split">
     <div>
@@ -33,7 +45,7 @@
       {{ .Content }}
       {{ with .Params.call.note }}<p class="note">{{ . | markdownify }}</p>{{ end }}
       {{ with .Params.call.download }}<p class="download"><a href="{{ .url | relURL }}" download>{{ .label }}</a></p>{{ end }}
-      {{ with .Params.call.remark }}<p class="note">{{ . }}</p>{{ end }}
+      {{ with .Params.call.remark }}<p class="note">{{ . | markdownify}}</p>{{ end }}
     </div>
   </div>
 </section>

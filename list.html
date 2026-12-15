@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section>
+  <div class="wrap">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose page-body">{{ . }}</div>{{ end }}
+    {{ with .Pages }}
+    <ul class="news-list">
+      {{ range . }}{{ partial "news-item.html" . }}{{ end }}
+    </ul>
+    {{ end }}
+  </div>
+</section>
+{{ end }}
