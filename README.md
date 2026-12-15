@@ -142,6 +142,15 @@ Si el build falla, el comentario lo indica. Abrí el enlace de detalles del buil
 
 Para ver el estado de una publicación: en GitHub, el tilde o la cruz junto al commit en `main`; en Cloudflare, dentro del proyecto, la pestaña **Deployments** / **Builds**.
 
+## 8. Después de publicar
+Actualizar rama principal local (main) y eliminar la rama temporal donde se trabajó
+```
+git checkout main
+git pull origin main
+git branch -d nombre-del-cambio
+git fetch --prune
+```
+
 ### Si algo salió mal después de publicar
 
 - **Rápido:** en el PR ya mergeado, botón **Revert**. Crea un PR nuevo que deshace el cambio; mergearlo.
