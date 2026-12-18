@@ -1,6 +1,6 @@
 ---
 title: "RPIC 2027"
-heading: "XXII Reunión de Trabajo en Procesamiento de la Información y Control"
+heading: "XXII Reunión de Trabajo en Procesamiento<br>de la Información y Control"
 when: "22 al 24 de septiembre de 2027"
 place:
   - "Universidad Nacional de Río Cuarto"
@@ -9,6 +9,9 @@ status:
   pill: "Próximamente"
   text: "Envío de trabajos hasta el 3 de mayo de 2027"
   deadline: "2027-05-03T23:59:00-03:00"
+  button:
+    label: "Envío de trabajos"
+    url: "/autores/"
 call:
   eyebrow: "Primera circular"
   title: "Llamado a presentación de trabajos"

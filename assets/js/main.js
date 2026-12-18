@@ -4,7 +4,7 @@
   if(el){
     var d=Math.ceil((new Date(el.dataset.deadline)-new Date())/86400000);
     if(d>1) el.textContent=el.dataset.many.replace("{n}",d);
-    else if(d===1) el.textContent=el.dataset.one;
+    else if(d===1) el.textContent=el.dataset.single;
   }
 
   // Haces de líneas ondulantes y nodos
