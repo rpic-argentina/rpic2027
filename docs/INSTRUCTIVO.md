@@ -155,9 +155,39 @@ En `content/_index.md`, sección `dates:`. Cambiar las dos partes de cada ítem:
 
 Hacer lo mismo en `_index.en.md`.
 
-### Cambiar la fecha límite y la cuenta regresiva
+### Cambiar el cartel y el botón de la portada (según la etapa)
 
-En el mismo archivo, bloque `status:`: cambiar `text` (texto visible) y `deadline` (fecha y hora usadas para calcular "Faltan N días"). Respetar el formato `2027-05-03T23:59:00-03:00`.
+En la apertura de la portada hay un **cartel** (estado + fecha + cuenta regresiva) y, a su lado, un **botón** con la acción principal del momento. Se editan en el bloque `status:` del encabezado de `content/_index.md` y `content/_index.en.md`:
+
+```yaml
+status:
+  pill: "Próximamente"
+  text: "Envío de trabajos hasta el 3 de mayo de 2027"
+  deadline: "2027-05-03T23:59:00-03:00"
+  button:
+    label: "Envío de trabajos"
+    url: "/autores/"
+```
+
+| Campo | Qué es |
+|---|---|
+| `pill` | Etiqueta corta de estado ("Próximamente", "Registro abierto") |
+| `text` | Frase del cartel |
+| `deadline` | Fecha y hora de cierre, para la cuenta regresiva ("Faltan N días"). Formato `2027-05-03T23:59:00-03:00`. **Si se borra esta línea, no se muestra la cuenta regresiva** |
+| `button.label` | Texto del botón (corto) |
+| `button.url` | Adónde lleva: `/autores/` (o `/autores/#ancla`) en español, `/en/autores/` en inglés. Los enlaces que empiezan con `http` abren en una pestaña nueva. **Si se borran las líneas `button`, no se muestra el botón** |
+
+**Al cambiar de etapa, actualizar el cartel y el botón en los dos idiomas.** Ejemplos:
+
+| Etapa | `pill` | `button.label` (ES / EN) |
+|---|---|---|
+| Envío de trabajos | Envío abierto | Envío de trabajos / Paper submission |
+| Versión definitiva | Camera ready | Enviar versión final / Submit camera-ready |
+| Inscripción | Registro abierto | Registrarse / Register |
+| Programa publicado | Programa disponible | Ver programa / View program |
+| Después del evento | Gracias por participar | Descargar certificados / Download certificates |
+
+Pautas: un solo botón por vez, con etiqueta de pocas palabras, y que lleve directamente a donde se hace la acción. Cuando pase la fecha de `deadline`, la cuenta regresiva desaparece sola, pero el cartel no cambia: hay que actualizarlo a mano.
 
 ### Cambiar el enlace de Instagram o Facebook
 

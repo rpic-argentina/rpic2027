@@ -2,7 +2,7 @@ nav_label:
   other: "Sections"
 days_many:
   other: "{n} days left"
-days_one:
+days_single:
   other: "1 day left"
 news_title:
   other: "News"

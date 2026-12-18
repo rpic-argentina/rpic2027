@@ -1,6 +1,6 @@
 ---
 title: "RPIC 2027"
-heading: "XXII Workshop on Information Processing and Control"
+heading: "XXII Workshop on Information<br>Processing and Control"
 when: "September 22–24, 2027"
 place:
   - "Universidad Nacional de Río Cuarto"
@@ -9,6 +9,9 @@ status:
   pill: "Coming soon"
   text: "Paper submission deadline: May 3, 2027"
   deadline: "2027-05-03T23:59:00-03:00"
+  button:
+    label: "Paper submission"
+    url: "/en/autores/"
 call:
   eyebrow: "First announcement"
   title: "Call for papers"
